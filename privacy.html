@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — LinkedIn AI Detector</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 40px 20px 80px;
+      font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2937; background: #f8fafc;
+      display: flex; justify-content: center;
+    }
+    main { width: 100%; max-width: 760px; }
+    .hero { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    .logo { width: 44px; height: 44px; border-radius: 10px; flex: 0 0 auto; position: relative;
+      background: linear-gradient(135deg, #0a66c2, #063d75); }
+    .logo::after { content: "AI"; position: absolute; inset: 0; display: grid; place-items: center;
+      color: #fff; font-weight: 800; }
+    h1 { font-size: 26px; margin: 0; }
+    .updated { color: #6b7280; font-size: 14px; margin: 2px 0 28px; }
+    h2 { font-size: 18px; margin: 30px 0 8px; }
+    p, li { color: #374151; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .tldr { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 16px 18px; }
+    code { background: rgba(0,0,0,.06); padding: 1px 6px; border-radius: 5px; font-size: 90%; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 13px; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e7eb; background: #14181d; }
+      p, li { color: #cbd5e1; }
+      .updated, footer { color: #9aa4b2; }
+      .tldr { background: #17233a; border-color: #24406b; }
+      code { background: rgba(255,255,255,.1); }
+      footer { border-color: #2b3038; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <span class="logo" aria-hidden="true"></span>
+      <h1>Privacy Policy — LinkedIn AI Detector</h1>
+    </div>
+    <p class="updated">Last updated: 2026</p>
+
+    <p>LinkedIn AI Detector is designed to be completely private. This policy explains what
+      the extension does and does not do with your information.</p>
+
+    <div class="tldr">
+      <strong>The short version:</strong> the extension does <strong>not</strong> collect,
+      store on our servers, transmit, share, or sell any of your data. All processing happens
+      locally on your device. We have no servers and receive nothing from you.
+    </div>
+
+    <h2>What the extension accesses</h2>
+    <ul>
+      <li><strong>LinkedIn post text.</strong> On <code>https://www.linkedin.com/*</code>, the
+        extension reads the text of posts in your feed to score how likely each is
+        AI-generated. This analysis runs entirely on your device using pattern heuristics and
+        Chrome's built-in on-device AI (Gemini Nano). Post text is <strong>never sent off your
+        device</strong>.</li>
+    </ul>
+
+    <h2>What the extension stores (locally only)</h2>
+    <p>Using Chrome's <code>storage</code> API, on your device:</p>
+    <ul>
+      <li><strong>Settings</strong> — your thresholds, toggles, and author allowlist (synced by
+        Chrome across your own signed-in profiles if you use Chrome Sync; that is handled by
+        Google Chrome, not by us).</li>
+      <li><strong>Cached scores</strong> — a per-post score cache so revisiting the feed doesn't
+        re-analyse posts you've already seen. Stored locally and expires automatically.</li>
+      <li><strong>Session stats</strong> — counts of posts scanned/flagged/hidden for the current
+        session.</li>
+    </ul>
+    <p>You can clear the cached scores at any time in the extension's Settings, and Chrome
+      removes all of this data automatically when you uninstall the extension.</p>
+
+    <h2>What we do NOT do</h2>
+    <ul>
+      <li>We do <strong>not</strong> operate any server or backend.</li>
+      <li>We do <strong>not</strong> make network requests. The only download involved is
+        Chrome's own Gemini Nano model, which is downloaded and managed by Google Chrome
+        itself, not by this extension.</li>
+      <li>We do <strong>not</strong> use analytics, tracking, cookies, or advertising.</li>
+      <li>We do <strong>not</strong> collect, transmit, or sell personal information.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><code>storage</code> — to save your settings and cache scores locally (described above).</li>
+      <li>Access to <code>https://www.linkedin.com/*</code> — to read post text and show score
+        badges in your feed. Used only for on-device analysis.</li>
+    </ul>
+
+    <h2>The on-device AI model</h2>
+    <p>The extension uses Chrome's built-in Gemini Nano model via the browser's Prompt API. The
+      model runs locally; prompts (post text) are processed on your device and are not sent to
+      Google or anyone else by this extension. The model is a shared, Chrome-managed resource;
+      its lifecycle is controlled by Google Chrome.</p>
+
+    <h2>Children</h2>
+    <p>This extension is not directed at children and collects no data from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be published at this location.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, contact the developer via the extension's
+      support/homepage URL listed on its Chrome Web Store page.</p>
+
+    <footer>LinkedIn AI Detector · 100% on-device · Not affiliated with LinkedIn or Google.</footer>
+  </main>
+</body>
+</html>
